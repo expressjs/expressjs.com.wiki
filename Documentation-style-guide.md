@@ -11,7 +11,7 @@ NOTE: The site currently uses h3 tags for top-level heads.
 
 ## Formatting conventions 
 
-## File names, code literals, routes
+### File names, code literals, routes
 
 Enclose the following in `<code>` tags so they are rendered inline in fixed-pitch font:
   * File names and directory paths; for example `package.json`.
@@ -24,3 +24,29 @@ Code samples longer than one line should be put within a `+js` tag to provide sy
   +js.
     code goes here...
 ```
+
+### Lists
+
+Use numbered lists _only_ when the order of the items is important; for example, the steps in a procedure:
+
+  1. Step one.
+  2. Step two.
+  3. And so on.
+
+Use bullet lists (unordered lists) for three or more items when the order is not significant; for example:
+
+Lists:
+
+  * Are easier to read than big blocks of text.
+  * Make items stand out.
+  * Clearly identify parallel items.
+
+Do not use bullets simply to start a regular paragraph.
+
+Capitalize list items.  End each item with a period only when ending a sentence, such as:
+
+ - In this example.
+ - In this other example.
+ - In this final example.
+
+Never end a list item with a comma, semicolon, or colon.
