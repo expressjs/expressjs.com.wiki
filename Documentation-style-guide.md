@@ -5,9 +5,12 @@ NOTE: The current expressjs.com site may not adhere to these guidelines, but:
  * New material should be conforming as much as possible.
 
 ##Headings 
-In general, top-level headings should be h2 tags, and sub-headings should be h3, h4, and so on, hierarchically.  Try to avoid having headings h5 and beyond as it generally presents too many levels and is often better to reorganize.  However, if you cannot avoid, there is no strict prohibition from using them.
 
-NOTE: The site currently uses h3 tags for top-level heads.
+Use [sentence case](http://grammar.about.com/od/rs/g/Sentence-Case.htm) for headings.  Basically, capitalize the first word; other words are only capitalized if they would normally be capitalized in a sentence.
+
+Use `h2` tags for top-level headings, and `h3` for the next level of sub-headings, `h4` for the next level.  Avoid using `h5` headings and lowever as it generally presents too many levels and is often better to reorganize.  However, if you cannot avoid, there is no strict prohibition from using them.
+
+NOTE: The site currently uses `h3` tags for top-level heads.  We'll correct this ASAP.
 
 ## Formatting conventions 
 
