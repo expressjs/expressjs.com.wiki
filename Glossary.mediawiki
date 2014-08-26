@@ -26,7 +26,7 @@ NOTE: This document is in Mediawiki format (wikitext), to take advantage of easy
 : When used as an adjective, hyphenate; for example: "This is open-source software." See [http://en.wikipedia.org/wiki/Open-source_software Open-source software on Wikipedia].  Note: Although it is common not to hyphenate this term, we are using the standard English rules for hyphenating a compound adjective
 
 ; Request
-: An HTTP request.  A client submits an HTTP request message to a server, which returns an response.  Must be one of several [https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods request methods] such as GET, POST, and so on.
+: An HTTP request.  A client submits an HTTP request message to a server, which returns an response.  Must use one of several [https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods request methods] such as GET, POST, and so on.
 
 ; Response
 : An HTTP response. A server returns an HTTP response message to the client. The response contains completion status information about the request and may also contain requested content in its message body.
