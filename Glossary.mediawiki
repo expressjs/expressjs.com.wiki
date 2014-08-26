@@ -5,7 +5,7 @@ NOTE: This document is in Mediawiki format (wikitext), to take advantage of easy
 <b>This is currently a working draft.</b>
 
 ; Application
-: In general, one or more programs designed to carry out operations for a specific purpose.  In the context of Express, an application is a program that uses the Express API running on the Node.js platform.  May also refer to an see [http://expressjs.com/api#express app object].
+: In general, one or more programs designed to carry out operations for a specific purpose.  In the context of Express, a program that uses the Express API running on the Node.js platform.  May also refer to an  [http://expressjs.com/api#express app object].
 
 ; API
 : Application programming interface.  Spell out on first use.
