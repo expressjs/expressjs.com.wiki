@@ -11,6 +11,12 @@ NOTE: The site currently uses h3 tags for top-level heads.
 
 ## Formatting conventions 
 
+## File names, code literals, routes
+
+Enclose the following in `&lt;code&gt;` tags so they are rendered inline in fixed-pitch font:
+  * File names and directory paths; for example `package.json`.
+  * Code elements when used inline, for example object names, function calls, and the like; for example `app.route()`.
+  * URLs and routes, for example `http://localhose:8000` or `/birds/about`.
 ### Code samples 
 Code samples longer than one line should be put within a `+js` tag to provide syntax highlighting:
 ```
