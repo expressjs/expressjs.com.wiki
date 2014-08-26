@@ -2,7 +2,7 @@ This serves as a guide for both authors and readers of spelling, capitalization,
 
 NOTE: This document is in Mediawiki format (wikitext), to take advantage of easy definition list formatting.
 
-> This is currently a working draft.
+<b>This is currently a working draft.</b>
 
 ; Application
 : In general, one or more programs designed to carry out operations for a specific purpose.  In the context of Express, an application is a program that uses the Express API running on the Node.js platform.  May also refer to an see [http://expressjs.com/api#express app object].
