@@ -4,16 +4,16 @@ NOTE: The current expressjs.com site may not adhere to these guidelines, but:
  * The intent is to update the site to conform to them.
  * New material should be conforming as much as possible.
 
-==Headings ==
+##Headings 
 In general, top-level headings should be h2 tags, and sub-headings should be h3, h4, and so on, hierarchically.  Try to avoid having headings h5 and beyond as it generally presents too many levels and is often better to reorganize.  However, if you cannot avoid, there is no strict prohibition from using them.
 
 NOTE: The site currently uses h3 tags for top-level heads.
 
-== Formatting conventions ==
+## Formatting conventions 
 
-=== Code samples ===
+### Code samples 
 Code samples longer than one line should be put within a `+js` tag to provide syntax highlighting:
 ```
   +js.
-<code goes here
+    code goes here...
 ```
