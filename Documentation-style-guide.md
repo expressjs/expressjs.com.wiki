@@ -19,7 +19,7 @@ NOTE: The site currently uses `h3` tags for top-level heads.  We'll correct this
 Enclose the following in `<code>` tags so they are rendered inline in fixed-pitch font:
   * File names and directory paths; for example `package.json`.
   * Code elements when used inline, for example object names, function calls, and the like; for example `app.route()`.
-  * URLs and routes, for example `http://localhose:8000` or `/birds/about`.
+  * URLs and routes, for example `http://localhost:8000` or `/birds/about`.
 
 ### Code samples 
 Code samples longer than one line should be put within a `+js` tag to provide syntax highlighting:
@@ -53,3 +53,23 @@ Capitalize list items.  End each item with a period only when ending a sentence,
  - In this final example.
 
 Never end a list item with a comma, semicolon, or colon.
+
+## Spelling, grammar, and usage
+
+Use American spelling and grammar: "behavior" instead of "behaviour," "color" instead of "colour," and so on.
+
+In lists of three or more items, use the [serial comma](http://grammar.about.com/od/grammarfaq/f/QAoxfordcomma.htm).
+
+Spell out acronyms and abbreviations upon first use, with the acronym in parenthesis.  For example:
+> This enables you to create a service-oriented architecture (SOA).
+
+Do not use latin abbreviations, which may not be understood by all readers.  Instead use the English equivalent:
+ * Insted of "i.e." use "that is".
+ * Insted of "e.g." use "for example".
+ * Insted of "etc." use "and so on".
+
+Put punctation inside quotation marks when they appear.  For example:
+> Use American spelling and grammar: "behavior" instead of "behaviour," "color" instead of "colour," and so on.
+
+EXCEPTION: If the item within the quotes is a literal such as used in keystroke entry, or if the meaning would otherwise be unclear, put the comma outside of the quotation mark.  For example:
+> At the prompt enter "Y", then hit Enter.
