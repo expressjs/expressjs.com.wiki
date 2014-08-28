@@ -54,6 +54,10 @@ Capitalize list items.  End each item with a period only when ending a sentence,
 
 Never end a list item with a comma, semicolon, or colon.
 
+### Notes, Warnings, and Related Information
+
+Use special div blocks to call out text for these items.  The images and styling below are just initial suggestions.  Once we decide for sure, we will add CSS classes to avoid using the inline CSS.
+
 ## Spelling, grammar, and usage
 
 Use American spelling and grammar: "behavior" instead of "behaviour," "color" instead of "colour," and so on.
