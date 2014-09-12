@@ -67,17 +67,21 @@ Use special div blocks to call out text for these items, for example:
 
 ## Spelling, grammar, and usage
 
-Use American spelling and grammar: "behavior" instead of "behaviour," "color" instead of "colour," and so on.
+Use American spelling and grammar: "behavior" instead of "behaviour," "color" instead of "colour," and so on.  
+
+Collective nouns, such as corporations, are singular, not plural:
+* CORRECT: StrongLoop is a company based in California (standard American usage).
+* INCORRECT: StrongLoop are a company based in California (standard British usage).
 
 In lists of three or more items, use the [serial comma](http://grammar.about.com/od/grammarfaq/f/QAoxfordcomma.htm).
 
 Spell out acronyms and abbreviations upon first use, with the acronym in parenthesis.  For example:
 > This enables you to create a service-oriented architecture (SOA).
 
-Do not use latin abbreviations, which may not be understood by all readers.  Instead use the English equivalent:
- * Insted of "i.e." use "that is".
- * Insted of "e.g." use "for example".
- * Insted of "etc." use "and so on".
+Do not use Latin abbreviations, which may not be understood by all readers.  Instead use the English equivalent:
+ * Instead of "i.e." use "that is".
+ * Instead of "e.g." use "for example".
+ * Instead of "etc." use "and so on".
 
 Put punctation inside quotation marks when they appear.  For example:
 > Use American spelling and grammar: "behavior" instead of "behaviour," "color" instead of "colour," and so on.
