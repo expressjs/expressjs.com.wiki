@@ -29,4 +29,4 @@ If, for some reason, the HTML code is not being generated as expected from a par
 2. If the opening tag in the Markdown file is a block-level element, the tag should be moved to the Jade file which includes the Markdown file.
 3. Markdown code does not work within block-level elements.
 4. Markdown code works within inline elements.
-5. Any code within backticks are interpreted literally, they will not be parsed as HTML.
+5. Any code within backticks are interpreted literally.
