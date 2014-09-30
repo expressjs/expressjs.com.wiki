@@ -23,4 +23,9 @@ Since Markdown does not support specification of element attributes, HTML maybe 
 3. **Limitations in the Markdown parser**  
 If, for some reason, the HTML code is not being generated as expected from a particular piece of Markdown, HTML may be used instead of the problematic Markdown code.
 
+### Tips
+
+1. If the opening tag in the Markdown file is a block-level element, it should be moved to the Jade file which includes the Markdown file.
+2. Markdown code does not work within block-level elements.
+3. Markdown code works within inline elements.
 
