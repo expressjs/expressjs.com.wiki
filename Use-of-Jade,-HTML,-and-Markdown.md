@@ -30,3 +30,4 @@ If, for some reason, the HTML code is not being generated as expected from a par
 3. Markdown code does not work within block-level elements.
 4. Markdown code works within inline elements.
 5. Any code within backticks are interpreted literally.
+6. Refer existing doc files for usage examples and guidelines.
