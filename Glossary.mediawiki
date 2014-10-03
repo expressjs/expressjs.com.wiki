@@ -11,7 +11,7 @@ NOTE: This document is in Mediawiki format (wikitext), to take advantage of easy
 : Application programming interface.  Spell out on first use.
 
 ; Express
-: A fast, un-opinionated, minimalist web framework for Node.js applications.  In general, prefer simply "Express" to "Express.js," though the latter is acceptable.
+: A fast, un-opinionated, minimalist web framework for Node.js applications.  Note that the name of the framework is "Express," not "Express.js".
 
 ; libuv
 : Multi-platform support library with focus on asynchronous I/O, primarily developed for use by Node.js.
