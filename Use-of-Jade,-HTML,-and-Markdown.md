@@ -6,7 +6,7 @@ Jade is solely used for breaking up the website into modular components and glui
 
 ## HTML
 
-None of the HTML files are manually created, they are generated from the Jade and Markdown files using the `make` command. For any changes to the site, edit the relevant Jade and Markdown files, not the generated HTML file. Any changes to HTML files will be overwritten when the `make` command is run.
+The HTML files are not created manually.  Instead, they are generated from the Jade and Markdown files using the `make` command. For any changes to the site, edit the relevant Jade and Markdown files, not the generated HTML file. Any changes to HTML files will be overwritten when the `make` command is run.
 
 Refer the next section on use of HTML in the Markdown files.
 
