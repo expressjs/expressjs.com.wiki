@@ -1,7 +1,7 @@
 Proposal: Restructure docs to accomodate localization.
 
 **Goal**: 
- - Existing English URLs are unchanged.
+ - Existing English URLs are unchanged.  They should be available at `http://expressjs.com/en/foo/bar.html` as well as `http://expressjs.com/foo/bar.html`.
  - Localized content provided at http://expressjs.com/xx, where xx is the ISO lang code, e.g. http://expressjs.com/jp for Japanese.  So for example URLS would be e.g.  http://expressjs.com/starter/installing.html --> http://expressjs.com/jp/starter/installing.html.
 
 This would require some restructuring of the repository.
