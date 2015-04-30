@@ -1,9 +1,7 @@
 > NOTE: This is a working initial draft of this page for easy use during initial discussion. At some point, we'll move it into the repo. 
 
-# Running Express in Production - header
-(background paragraph - why you want to consider this)
-
-# Popular/Leading Choices - header
+## Overview
+Introductory background paragraph: Why you might want to consider this.
 
 ## Strong-PM
 (summary paragraph - with links)
