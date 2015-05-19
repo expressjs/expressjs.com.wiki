@@ -82,7 +82,16 @@ Processes:
 
 ### View logs
 
+```
+$ slc ctl --control http://your.remote.host log-dump express-example-app --follow 
+```
+
 ### Update your environment with no downtime
+
+```
+$ slc ctl env-set express-example-app NODE_ENV=production
+Environment updated: Updated environment, restarting app 
+```
 
 ### Start another app
 
