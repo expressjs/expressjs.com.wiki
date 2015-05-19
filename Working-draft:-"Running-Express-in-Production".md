@@ -68,7 +68,36 @@ Id          Name         Scale
  1  my-app    1
 ```
 
+Change cluster size:
+```
+slc ctl set-size express-example-app 2
+slc ctl
+```
+...
+Processes:
+        ID      PID   WID  Listening Ports  Tracking objects?  CPU profiling?
+    1.1.57692  57692   0
+    1.1.57693  57693   1     0.0.0.0:3001
+    1.1.57694  57694   2     0.0.0.0:3001
+```
+
+### View logs
+
+### Update your environment with no downtime
+
+### Start another app
+
+### View CPU and memory profiles
+
+### Monitor performance metrics
+
+### Deploy to a remote host
+
+
 ### Documentation
+
+- [Operating Node apps](http://docs.strongloop.com/display/SLC)
+- [Using Process Manager](http://docs.strongloop.com/display/SLC/Using+Process+Manager).
 
 ## PM2
 
