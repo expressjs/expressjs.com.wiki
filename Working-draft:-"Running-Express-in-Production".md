@@ -7,6 +7,9 @@ When running Express apps in production, it is helpful to use a "process manager
 - Modify settings dynamically to improve performance.
 
 The following are the most popular process managers for Express and other Node applications:
+- StrongLoop Process Manager
+- PM2
+- Forever
 
 ## StrongLoop Process Manager
 
