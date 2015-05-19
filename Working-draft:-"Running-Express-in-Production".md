@@ -1,9 +1,17 @@
 > NOTE: This is a working initial draft of this page for easy use during initial discussion. At some point, we'll move it into the repo. 
 
 ## Overview
-When running Express in production like any other Node application, it is highly recommended to utilize tooling to help manage the application's runtime often referred to as "process managers".  Some of the benefits for using these process managers are to be able to restart Express automatically if it crashes, get insight into its runtime performance and characteristics and change them dynamically.
+When running Express apps in production, it is helpful to use a "process manager" to:
 
-The following are popular and recommended process managers to run Express and other Node applications:
+- Restart the app automatically if it crashes.
+- Gain insights into runtime performance and characteristics.
+- Modify settings dynamically to improve performance.
+
+The following are the most popular process managers for Express and other Node applications:
+
+- StrongLoop Process Manager
+- PM2
+- Forever
 
 ## StrongLoop Process Manager
 
