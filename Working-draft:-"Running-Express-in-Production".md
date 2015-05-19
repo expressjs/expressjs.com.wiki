@@ -60,6 +60,14 @@ Processes:
     1.1.57696  57696   4     0.0.0.0:3001
 ```
 
+List all apps (services) under management:
+
+```
+slc ctl ls
+Id          Name         Scale
+ 1  my-app    1
+```
+
 ### Documentation
 
 ## PM2
