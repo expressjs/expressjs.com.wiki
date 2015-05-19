@@ -38,7 +38,7 @@ $ [sudo] npm install forever -g
 
 **Basic Usage**
 
-To start a script, `cd` to the directory of the target script and execute:
+To start a script, execute the `forever start` command and specify the path of the script.
 
 ```
 $ forever start script.js
