@@ -28,6 +28,40 @@ You can work with StrongLoop PM using a powerful CLI tool, `slc`, or a graphical
 
 For more information, see http://strong-pm.io/.
 
+### Installation
+
+```
+[sudo] npm install -g strongloop
+```
+
+### Basic use
+
+```
+cd my-app
+slc start
+```
+
+View status of Process Manager and the app:
+```
+$ slc ctl
+Service ID: 1
+Service Name: my-app
+Environment variables:
+  No environment variables defined
+Instances:
+    Version  Agent version  Cluster size
+     4.1.13      1.5.14           4
+Processes:
+        ID      PID   WID  Listening Ports  Tracking objects?  CPU profiling?
+    1.1.57692  57692   0
+    1.1.57693  57693   1     0.0.0.0:3001
+    1.1.57694  57694   2     0.0.0.0:3001
+    1.1.57695  57695   3     0.0.0.0:3001
+    1.1.57696  57696   4     0.0.0.0:3001
+```
+
+### Documentation
+
 ## PM2
 
 PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and will facilitate common system admin tasks.
@@ -38,13 +72,13 @@ For more information, see https://github.com/Unitech/pm2.
 
 Forever is a simple CLI tool for ensuring that a given script runs continuously (forever). Its simple interface makes it ideal for running smaller deployments of Node apps and scripts.
 
-**Installation**
+### Installation
 
 ```
 $ [sudo] npm install forever -g
 ```
 
-**Basic Usage**
+### Basic use
 
 To start a script, execute the `forever start` command and specify the path of the script.
 
@@ -88,6 +122,6 @@ If you want to stop all the scripts started by `forever` use the `forever stopal
 $ forever stopall
 ```
 
-**Documentation**
+### Documentation
 
 Forever has many more options, and it also provides a module for programmatically using the `forever` API. For more details, refer https://github.com/foreverjs/forever.
