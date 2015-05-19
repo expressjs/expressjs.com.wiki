@@ -72,7 +72,6 @@ Change cluster size:
 ```
 slc ctl set-size express-example-app 2
 slc ctl
-```
 ...
 Processes:
         ID      PID   WID  Listening Ports  Tracking objects?  CPU profiling?
