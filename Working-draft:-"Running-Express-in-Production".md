@@ -13,6 +13,8 @@ The following are the most popular process managers for Express and other Node a
 - PM2
 - Forever
 
+For a detailed comparison of these three, see http://strong-pm.io/compare/.
+
 ## StrongLoop Process Manager
 
 StrongLoop Process Manager (StrongLoop PM) is a production process manager for Node.js applications with built-in load balancing, monitoring, multi-host deployment, and a graphical console.
@@ -31,14 +33,14 @@ For more information, see http://strong-pm.io/.
 ### Installation
 
 ```
-[sudo] npm install -g strongloop
+$ [sudo] npm install -g strongloop
 ```
 
 ### Basic use
 
 ```
-cd my-app
-slc start
+$ cd my-app
+$ slc start
 ```
 
 View status of Process Manager and the app:
@@ -63,7 +65,7 @@ Processes:
 List all apps (services) under management:
 
 ```
-slc ctl ls
+$ slc ctl ls
 Id          Name         Scale
  1  my-app    1
 ```
@@ -77,6 +79,30 @@ Id          Name         Scale
 
 PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and will facilitate common system admin tasks.
 
+### Installation
+
+```
+$ [sudo] npm install pm2 -g
+```
+
+### Basic use
+
+```
+$ cd <my-app>
+$ pm2 start app.js
+[PM2] restartProcessId process id 0
+[PM2] Process successfully started
+┌──────────┬────┬──────┬───────┬────────┬─────────┬────────┬─────────────┬──────────┐
+│ App name │ id │ mode │ pid   │ status │ restart │ uptime │ memory      │ watching │
+├──────────┼────┼──────┼───────┼────────┼─────────┼────────┼─────────────┼──────────┤
+│ my-app   │ 0  │ fork │ 64029 │ online │ 1       │ 0s     │ 17.816 MB   │ disabled │
+└──────────┴────┴──────┴───────┴────────┴─────────┴────────┴─────────────┴──────────┘
+ Use `pm2 show <id|name>` to get more details about an app
+
+```
+
+
+### Documentation
 For more information, see https://github.com/Unitech/pm2.
 
 ## Forever
