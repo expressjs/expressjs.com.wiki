@@ -102,6 +102,11 @@ $ pm2 start app.js
 
 ```
 
+List all running processes:
+
+```
+$ pm2 list
+```
 
 ### Documentation
 For more information, see https://github.com/Unitech/pm2.
