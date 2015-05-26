@@ -155,7 +155,7 @@ $ pm2 logs [name | id]
 To view the raw logs:
 ```
 $ pm2 logs [name | id] --raw
-
+```
 To clear the logs:
 ```
 $ pm2 flush [name | id]
