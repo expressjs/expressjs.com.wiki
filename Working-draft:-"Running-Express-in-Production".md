@@ -6,6 +6,9 @@ When running Express apps in production, it is helpful to use a "process manager
 - Restart the app automatically if it crashes.
 - Gain insights into runtime performance and resource consumption.
 - Modify settings dynamically to improve performance.
+- Control clustering.
+
+Running a Node app with a Process Manager is a little bit like starting an application inside an Application Server.
 
 The following are the most popular process managers for Express and other Node applications:
 
