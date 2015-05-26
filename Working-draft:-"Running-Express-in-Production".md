@@ -27,7 +27,7 @@ It enables you to:
 - View performance metrics on your application.
 - Easily manage multi-host deployments with Nginx integration.
 
-You can work with StrongLoop PM using a powerful CLI tool, `slc`, or a graphical tool, Arc.  It's an open source, with professional support provided by StrongLoop.
+You can work with StrongLoop PM using a powerful CLI tool, `slc`, or a graphical tool, Arc.  It's open source, with professional support provided by StrongLoop.
 
 For more information, see http://strong-pm.io/.
 
