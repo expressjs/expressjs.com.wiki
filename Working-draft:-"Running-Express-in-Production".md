@@ -88,8 +88,9 @@ $ [sudo] npm install pm2 -g
 
 ### Basic use
 
+Starting an app with `pm2` requires the path of the app to be specified. However, stopping, restarting, and deleting requires just the name or the id of the app.
+
 ```
-$ cd <my-app>
 $ pm2 start app.js
 [PM2] restartProcessId process id 0
 [PM2] Process successfully started
@@ -102,6 +103,12 @@ $ pm2 start app.js
 
 ```
 
+Starting an app with `pm2` will immediately send it to the background. You can control the background app from the commandline using various `pm2` commands.
+
+Once an app is started with `pm2` it is registered in `pm2`'s list of processes with an id, which makes it possible to manage apps with the same name from different directories on the system, using their ids.
+
+Note that, if more than one app with the same name are running, `pm2` commands will affect all of them. So use ids instead of names to manage the apps, unless your intention is bulk management.
+
 List all running processes:
 
 ```
@@ -110,7 +117,56 @@ $ pm2 list
 
 Stop an app:
 ```
-$ pm2 stop my-app
+$ pm2 stop 0
+```
+
+Restart an app:
+```
+$ pm2 restart 0
+```
+
+To view detailed information about an app:
+```
+$ pm2 show 0
+```
+
+To remove an app from `pm2`'s registry:
+
+```
+$ pm2 delete 0
+```
+
+### Monitoring
+
+You can launch `pm2`'s live monitor to visualize the status of various apps using its `monit` command.
+
+```
+$ pm2 monit
+```
+
+### Logs
+
+To view formatted logs:
+
+```
+$ pm2 logs [name | id]
+```
+
+To view the raw logs:
+```
+$ pm2 logs [name | id] --raw
+
+To clear the logs:
+```
+$ pm2 flush [name | id]
+```
+
+### Load balancing
+
+To enable load balancing and to use all the cores of the CPU, use the `-i` option with the `max` value to start the apps.
+
+```
+$ pm2 start my-app.js -i max
 ```
 
 ### Documentation
