@@ -16,7 +16,7 @@ The following are the most popular process managers for Express and other Node a
 - PM2
 - Forever
 
-We'll take a brief look at how to use each of these tools.
+Here's a brief look at each of these tools.
 For a detailed comparison, see http://strong-pm.io/compare/.
 
 ## StrongLoop Process Manager
