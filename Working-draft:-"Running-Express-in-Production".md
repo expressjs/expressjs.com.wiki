@@ -35,6 +35,11 @@ You can work with StrongLoop PM using a powerful CLI tool, `slc`, or a graphical
 
 For more information, see http://strong-pm.io/.
 
+Full documentation:
+
+- [Operating Node apps](http://docs.strongloop.com/display/SLC)
+- [Using Process Manager](http://docs.strongloop.com/display/SLC/Using+Process+Manager).
+
 ### Installation
 
 ```
@@ -48,7 +53,7 @@ $ cd my-app
 $ slc start
 ```
 
-View status of Process Manager and the app:
+View status of Process Manager and all deployed apps:
 ```
 $ slc ctl
 Service ID: 1
@@ -75,14 +80,32 @@ Id          Name         Scale
  1          my-app       1
 ```
 
-### Documentation
+Stop an app:
+```
+$ slc ctl stop my-app
+```
 
-- [Operating Node apps](http://docs.strongloop.com/display/SLC)
-- [Using Process Manager](http://docs.strongloop.com/display/SLC/Using+Process+Manager).
+Restart an app:
+```
+$ slc ctl restart my-app
+```
+
+You can also "soft restart," which gives worker processes a grace period to close existing connections, then restarts the current application:
+```
+$ slc ctl soft-restart my-app
+```
+
+To remove an app from managemenet:
+
+```
+$ slc ctl remove my-app
+```
 
 ## PM2
 
 PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and will facilitate common system admin tasks.
+
+For more information, see https://github.com/Unitech/pm2.
 
 ### Installation
 
@@ -107,7 +130,7 @@ $ pm2 start app.js
 
 ```
 
-Starting an app with `pm2` will immediately send it to the background. You can control the background app from the commandline using various `pm2` commands.
+Starting an app with `pm2` will immediately send it to the background. You can control the background app from the command line using various `pm2` commands.
 
 Once an app is started with `pm2` it is registered in `pm2`'s list of processes with an id, which makes it possible to manage apps with the same name from different directories on the system, using their ids.
 
@@ -173,12 +196,11 @@ To use all CPU cores on a server, use the `-i` option with the `max` value to st
 $ pm2 start my-app.js -i max
 ```
 
-### Documentation
-For more information, see https://github.com/Unitech/pm2.
-
 ## Forever
 
 Forever is a simple CLI tool for ensuring that a given script runs continuously (forever). Its simple interface makes it ideal for running smaller deployments of Node apps and scripts.
+
+For more information, see https://github.com/foreverjs/forever.
 
 ### Installation
 
@@ -230,6 +252,4 @@ If you want to stop all the scripts started by `forever` use the `forever stopal
 $ forever stopall
 ```
 
-### Documentation
-
-Forever has many more options, and it also provides a module for programmatically using the `forever` API. For more details, refer https://github.com/foreverjs/forever.
+Forever has many more options, and it also provides a module for programmatically using the `forever` API. 
