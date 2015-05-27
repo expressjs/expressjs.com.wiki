@@ -8,7 +8,7 @@ When running Express apps in production, it is helpful to use a "process manager
 - Modify settings dynamically to improve performance.
 - Control clustering.
 
-Running a Node app with a Process Manager is a little bit like starting an application inside an Application Server.
+A Process Manager is a little bit like an application server: it's a "container" for applications that facilitates deployment and enables you to manage the application at runtime.
 
 The following are the most popular process managers for Express and other Node applications:
 
