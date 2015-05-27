@@ -72,7 +72,7 @@ List all apps (services) under management:
 ```
 $ slc ctl ls
 Id          Name         Scale
- 1  my-app    1
+ 1          my-app       1
 ```
 
 ### Documentation
