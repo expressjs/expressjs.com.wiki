@@ -29,7 +29,7 @@ It enables you to:
 - Keep processes and clusters alive forever.
 - View performance metrics on your application.
 - Easily manage multi-host deployments with Nginx integration.
-- Unify multiple StrongLoop PM's to a distributed microservices runtime managed within the Arc Process Manager
+- Unify multiple StrongLoop PMs to a distributed microservices runtime managed from Arc.
 
 You can work with StrongLoop PM using a powerful CLI tool, `slc`, or a graphical tool, Arc.  It's open source, with professional support provided by StrongLoop.
 
