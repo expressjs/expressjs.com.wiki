@@ -165,9 +165,9 @@ To clear the logs:
 $ pm2 flush [name | id]
 ```
 
-### Load balancing
+### Clustering
 
-To enable load balancing and to use all the cores of the CPU, use the `-i` option with the `max` value to start the apps.
+To use all CPU cores on a server, use the `-i` option with the `max` value to start the apps.
 
 ```
 $ pm2 start my-app.js -i max
