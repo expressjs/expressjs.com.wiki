@@ -163,38 +163,6 @@ To remove an app from `pm2`'s registry:
 $ pm2 delete 0
 ```
 
-### Monitoring
-
-You can launch `pm2`'s live monitor to visualize the status of various apps using its `monit` command.
-
-```
-$ pm2 monit
-```
-
-### Logs
-
-To view formatted logs:
-
-```
-$ pm2 logs [name | id]
-```
-
-To view the raw logs:
-```
-$ pm2 logs [name | id] --raw
-```
-To clear the logs:
-```
-$ pm2 flush [name | id]
-```
-
-### Clustering
-
-To use all CPU cores on a server, use the `-i` option with the `max` value to start the apps.
-
-```
-$ pm2 start my-app.js -i max
-```
 
 ## Forever
 
