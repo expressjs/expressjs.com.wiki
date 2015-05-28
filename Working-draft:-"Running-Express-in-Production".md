@@ -37,8 +37,8 @@ For more information, see http://strong-pm.io/.
 
 Full documentation:
 
-- [Operating Node apps](http://docs.strongloop.com/display/SLC)
-- [Using Process Manager](http://docs.strongloop.com/display/SLC/Using+Process+Manager).
+- [Operating Node apps (StrongLoop documentation)](http://docs.strongloop.com/display/SLC)
+- [Using StrongLoop Process Manager](http://docs.strongloop.com/display/SLC/Using+Process+Manager).
 
 ### Installation
 
@@ -103,7 +103,7 @@ $ slc ctl remove my-app
 
 ## PM2
 
-PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and will facilitate common system admin tasks.
+PM2 is a production process manager for Node.js applications with a built-in load balancer. It allows you to keep applications alive forever, to reload them without downtime and will facilitate common system admin tasks.  It also enables you to manage application logging, monitoring, and clustering.
 
 For more information, see https://github.com/Unitech/pm2.
 
@@ -162,7 +162,6 @@ To remove an app from `pm2`'s registry:
 ```
 $ pm2 delete 0
 ```
-
 
 ## Forever
 
