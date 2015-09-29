@@ -6,19 +6,17 @@ Express Roadmap meeting
 
 ============
 
-Other possible attendees:
+Other possible future attendees:
 - Jonathan Nong
 - Fishrock123 (Jeremiah)
 
-## Discuss the high level Express roadmap.
+## High level Express roadmap.
 
 I'd like to spend the majority of the meeting on this. Let's get some concrete buckets down and areas we think would be valuable Express users. 
 
 What’s preventing 5.0 beta release?
 - Doug has some things that are breaking changes, but he’s been waiting.
 - For things that we don’t have an alternative, can we create an upgrade library.
-
-
 
 ### Documentation
 
@@ -66,3 +64,13 @@ How to make it clear what versions of Node and other modules you can use Express
 - Big can of worms (Ritch)
 - Should we add Express to StrongLoop’s “top down” CI?  Could also add all the sub-dependencies. (Ritch)
 - CI would only need to be invoked when there is a new node.js or module release.
+
+## Notes from Hage Yaapa
+
+1. More / better guides for beginners
+2. Possibly create Express 5 migration guide
+3. Possibly put up the 5.x alpha docs
+4. Express library patcher (auto updater)
+5. Document configurations which can help harden security / stability
+6. Wiki-based community-contributed guides
+7. What can we do to encourage and facilitate contributions?
