@@ -50,12 +50,12 @@ Need also:
 - Known configuration problems that can lead to security issues.
 - Give tips on how to configure things properly
 - People encounter 3d party bugs that lead to security issues.  Link to Node.js security known issues.
-
 Need more documentation around this.
 
 - IBM people have access to an HTTP validation library that could be run vs. Express.  Does it make sense to do that?  If so, can we make it happen? (Ritch)
-- Express has no performance benchmarks/tests.  Need a way to gauge if a change will improve or worsen performance (Doug)  Want continuous benchmarking (Ritch)
-Anything is better than what is there now (Doug)
+- Express has no performance benchmarks/tests.  Need a way to gauge if a change will improve or worsen performance (Doug)  
+ - Want continuous benchmarking (Ritch)
+ - Anything is better than what is there now (Doug)
 
 ### Compatibility
  
