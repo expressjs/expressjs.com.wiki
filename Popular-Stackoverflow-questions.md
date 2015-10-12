@@ -6,5 +6,5 @@ There are lots of good questions there; here are a few that are in both lists:
  - [How to get GET (query string) variables in Express.js on Node.js?](http://stackoverflow.com/questions/6912584/how-to-get-get-query-string-variables-in-express-js-on-node-js)
  - [How to structure an application?](http://stackoverflow.com/questions/5778245/expressjs-how-to-structure-an-application) 
   - Related: [Breaking up the app.js file](http://stackoverflow.com/questions/7732293/node-js-express-js-breaking-up-the-app-js-file)
- - [How to get POST a query](http://stackoverflow.com/questions/5710358/how-to-get-post-a-query-in-express-js-node-js/)
+- [How to get POST a query](http://stackoverflow.com/questions/5710358/how-to-get-post-a-query-in-express-js-node-js/)
 - [How to allow CORS?](http://stackoverflow.com/questions/7067966/how-to-allow-cors-in-express-node-js)
