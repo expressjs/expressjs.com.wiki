@@ -12,3 +12,4 @@ There are lots of good questions there; here are a few that are in both lists:
 
 - [How to get POST a query](http://stackoverflow.com/questions/5710358/how-to-get-post-a-query-in-express-js-node-js/)
 - [How to allow CORS?](http://stackoverflow.com/questions/7067966/how-to-allow-cors-in-express-node-js)
+- [Node.js Error: Can't set headers after they are sent](http://stackoverflow.com/questions/7042340/node-js-error-cant-set-headers-after-they-are-sent)
