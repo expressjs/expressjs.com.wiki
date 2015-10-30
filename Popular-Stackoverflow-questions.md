@@ -13,4 +13,4 @@ There are lots of good questions there; here are a few that are in both lists:
 - [How to get POST a query](http://stackoverflow.com/questions/5710358/how-to-get-post-a-query-in-express-js-node-js/)
 - [How to allow CORS?](http://stackoverflow.com/questions/7067966/how-to-allow-cors-in-express-node-js)
 - [Node.js Error: Can't set headers after they are sent](http://stackoverflow.com/questions/7042340/node-js-error-cant-set-headers-after-they-are-sent)
-- [Error handling](https://www.joyent.com/developers/node/design/errors) - This topic comes up a lot.  Link is to a Joyent doc.  Can we extract the stuff that's most relevant to Express?
+- [Error handling](https://www.joyent.com/developers/node/design/errors) - This topic comes up a lot in various guises.  Link is to a Joyent doc.  Can we extract the stuff that's most relevant to Express?
