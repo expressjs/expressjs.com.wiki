@@ -1,5 +1,7 @@
 NOTE: This is a working draft of documents per [issue #462](https://github.com/strongloop/expressjs.com/issues/462).  It has not been finalized or approved and is **NOT** official in any way.  If you are interested in contributing, please comment on the issue.
 
+This is all based on https://nodejs.org/en/security/.
+
 ----
 
 ## Reporting a Bug
