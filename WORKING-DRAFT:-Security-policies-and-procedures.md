@@ -3,6 +3,11 @@ NOTE: This is a working draft of documents per [issue #462](https://github.com/s
 This is all based on https://nodejs.org/en/security/.
 
 ----
+Contents:
+- [Reporting a bug](#reporting-a-bug)
+- [Disclosure Policy](#disclosure-policy)
+- [Receiving Security Updates](#receiving-security-updates)
+- [Comments on this Policy](#comments-on-this-policy)
 
 ## Reporting a Bug
 
