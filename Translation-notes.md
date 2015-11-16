@@ -18,9 +18,11 @@ Pages that probably shouldn't be translated.  While these are useful, they aren'
 
 ## Existing translations
 
+__Work in Progress__
+
 | Language  | Most recent commit | Number of translated pages
-| ------------- | ------------- |
-| es |  |
+| ---- | ----- | ---
+| es | TBD | TBD
 | ja |  |
 | ru |  |
 | zh |  |
