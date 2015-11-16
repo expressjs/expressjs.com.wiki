@@ -8,7 +8,8 @@ TBD
 
 The only kramdown element we use widely is `~~~js` for a block of JavaScript code.
 
-This is equivalent to: ```<pre class="language-javascript"><code class="language-javascript">```
+This is equivalent to: 
+```<pre class="language-javascript"><code class="language-javascript">```
 
 ## Omit
 Pages that probably shouldn't be translated.  While these are useful, they aren't really part of the technical documentation and could easily be omitted:
