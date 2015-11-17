@@ -1,3 +1,8 @@
+- [Formatting](#formatting)
+- [Omit from translation](#omit-from-translation)
+- [Existing translations](#existing-translations)
+
+---
 ## Formatting
 
 ### Kramdown
@@ -45,7 +50,7 @@ For intra-site links, use `{{ page.lang }}/` to insert the lang code.  However, 
 
 _Details TBD_
 
-### Header directives
+### Page header
 
 In the Jekyll header only the title text should be translated:
 
@@ -58,23 +63,24 @@ lang: en
 ---
 ```
 
-Without special work, we cannot enclose this in comments, but we could add a comment _after_ the block, like this:
+We can enclose this with YAML comments for the translators, like this:
 
 ```
+### TRANSLATE ONLY "title" CONTENT IN THIS SECTION
 ---                                                                                          
 layout: page
 title: Express basic routing tutorial
 menu: starter
 lang: en
 ---
-<!-- START TRANSLATION HERE -->
+### END HEADER BLOCK - BEGIN GENERAL TRANSLATION
 ...
 ```
 _Will that be sufficient?_
 
 We would still need to ensure that the "title" text gets translated.
 
-## Omit from translation?
+## Omit from translation
 
 These pages probably shouldn't be translated.  While these are useful, they aren't really part of the technical documentation:
 - http://expressjs.com/resources/applications.html - `/resources/applications.md`
