@@ -33,6 +33,17 @@ This is equivalent to:
 
 It should be possible to simply global search & replace the Kramdown markup to avoid any issues.
 
+**Alternative**: Instead of the above, we could enclose each code block with HTML comments, e.g.:
+
+<pre>
+<!-- DO NOT TRANSLATE -->
+~~~js
+... //JS code
+~~~
+<!-- END DO NOT TRANSLATE -->
+</pre>
+
+
 ### Line endings
 
 Need to change all EOL from LF to CRLF.  This will likely be a pre/post-processing task, unless
