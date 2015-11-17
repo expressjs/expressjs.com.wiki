@@ -6,19 +6,37 @@ TBD
 
 ### Kramdown
 
-The only kramdown element we use widely is `~~~js` for a block of JavaScript code.
+The only kramdown element we use widely is for a block of JavaScript or shell script:
+
+```
+~~~js
+... //JS code
+~~~
+```
+
+And
+```
+~~~sh
+... //Shell commands
+~~~
+```
 
 This is equivalent to: 
-```<pre><code class="language-javascript">```
+```
+<pre><code class="language-javascript">
+...
+</code></pre>
+```
 
-## Omit
-Pages that probably shouldn't be translated.  While these are useful, they aren't really part of the technical documentation and could easily be omitted:
+**NOTE**: With the current CSS, you have to put the HTML tags on the same line as the first line of code (and likewise for the closing tags).
+
+## Omit from translation?
+
+These pages probably shouldn't be translated.  While these are useful, they aren't really part of the technical documentation:
 - http://expressjs.com/resources/applications.html - `/resources/applications.md`
 - http://expressjs.com/resources/books-blogs.html - `/resources/books-blogs.md`
 
 ## Existing translations
-
-__Work in Progress__
 
 | Lang  | Most recent commit | No. translated pages | Comments | Recom-<br/>mendation
 | ---- | ---- | ---- | ---- | ----
