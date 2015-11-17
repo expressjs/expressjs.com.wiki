@@ -36,11 +36,11 @@ It should be possible to simply global search & replace the Kramdown markup to a
 **Alternative**: Instead of the above, we could enclose each code block with HTML comments, e.g.:
 
 <pre>
-<!-- DO NOT TRANSLATE -->
+&lt;!-- DO NOT TRANSLATE -->
 ~~~js
 ... //JS code
 ~~~
-<!-- END DO NOT TRANSLATE -->
+&lt;!-- END DO NOT TRANSLATE -->
 </pre>
 
 
