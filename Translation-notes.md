@@ -9,7 +9,7 @@ TBD
 The only kramdown element we use widely is `~~~js` for a block of JavaScript code.
 
 This is equivalent to: 
-```<pre class="language-javascript"><code class="language-javascript">```
+```<pre><code class="language-javascript">```
 
 ## Omit
 Pages that probably shouldn't be translated.  While these are useful, they aren't really part of the technical documentation and could easily be omitted:
@@ -20,7 +20,7 @@ Pages that probably shouldn't be translated.  While these are useful, they aren'
 
 __Work in Progress__
 
-| Language  | Most recent commit | Number of translated pages | Comments | Recommendation
+| Lang  | Most recent commit | No. translated pages | Comments | Recommendation
 | ---- | ---- | ---- | ---- | ----
 | es | 3-15-2015 | 2 | | Translate
 | ja | 9-1-2015 | 6 | Home page plus `/starter` content translated. | Retranslate or translate remainder
