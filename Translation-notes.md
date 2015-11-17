@@ -20,11 +20,11 @@ Pages that probably shouldn't be translated.  While these are useful, they aren'
 
 __Work in Progress__
 
-| Lang  | Most recent commit | No. translated pages | Comments | Recommendation
+| Lang  | Most recent commit | No. translated pages | Comments | Recom-<br/>mendation
 | ---- | ---- | ---- | ---- | ----
 | es | 3-15-2015 | 2 | | Translate
 | ja | 9-1-2015 | 6 | Home page plus `/starter` content translated. | Retranslate or translate remainder
 | ru | 11-09-2015 | 6 | Home page plus `/starter` content translated.  | Retranslate or translate remainder
 | zh | 9-20-2015 | 6 | Home page plus most `/starter` content translated.  | Retranslate or translate remainder
-| ko | 6-13-2015 |  2 | Home page plus `/starter/installing.md` translated. | Translate.
+| ko | 6-13-2015 |  2 | Home page plus installation translated. | Translate.
 | pt-br | 11-13-2015 | All | Very recent | Keep.  Translate new content. 
