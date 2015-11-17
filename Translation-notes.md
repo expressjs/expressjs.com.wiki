@@ -4,18 +4,18 @@
 
 The only kramdown element we use widely is for a block of JavaScript or shell script:
 
-```
+<pre>
 ~~~js
 ... //JS code
 ~~~
-```
+</pre>
 
 And
-```
+<pre>
 ~~~sh
 ... //Shell commands
 ~~~
-```
+</pre>
 
 This is equivalent to: 
 ```
@@ -35,7 +35,7 @@ we find a way to get GH to accept CRLF endings.   TBD.
 
 ### Mark community vs. official translations
 
-It probably makes sense for us to mark the pages that we have translated vs. those contributed by the community.
+It probably makes sense for us to mark the pages that we have translate vs. those contributed by the community.
 
 ### Language directive
 
