@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## Formatting
 
 ### Kramdown
@@ -42,6 +40,8 @@ It probably makes sense for us to mark the pages that we have translate vs. thos
 ### Language directive
 
 For intra-site links, use `{{ page.lang }}/` to insert the lang code.  However, these are currently NOT in the English content, and just adding them does not work.  We should be able to sort this out so it becomes a "no op" for translation.
+
+_Details TBD_
 
 ### Header directives
 
