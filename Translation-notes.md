@@ -31,11 +31,13 @@ It should be possible to simply global search & replace the Kramdown markup to a
 ### Line endings
 
 Need to change all EOL from LF to CRLF.  This will likely be a pre/post-processing task, unless
-we find a way to get GH to accept CRLF endings.   TBD.
+we find a way to get GH to accept CRLF endings--_looking into this - TBD_.
 
 ### Mark community vs. official translations
 
 It probably makes sense for us to mark the pages that we have translate vs. those contributed by the community.
+
+_Any issue with doing this?_
 
 ### Language directive
 
@@ -68,8 +70,9 @@ lang: en
 <!-- START TRANSLATION HERE -->
 ...
 ```
+_Will that be sufficient?_
 
-But we would need to ensure that the "title" text gets translated.
+We would still need to ensure that the "title" text gets translated.
 
 ## Omit from translation?
 
