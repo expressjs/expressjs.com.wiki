@@ -1,8 +1,4 @@
-## Translatable elements
-
-For a .md document, enumerate what is translatable content and what is not.
-
-TBD
+## Formatting
 
 ### Kramdown
 
@@ -29,6 +25,49 @@ This is equivalent to:
 ```
 
 **NOTE**: With the current CSS, you have to put the HTML tags on the same line as the first line of code (and likewise for the closing tags).
+
+It should be possible to simply global search & replace the Kramdown markup to avoid any issues.
+
+### Line endings
+
+Need to change all EOL from LF to CRLF.  This will likely be a pre/post-processing task, unless
+we find a way to get GH to accept CRLF endings.   TBD.
+
+### Mark community vs. official translations
+
+It probably makes sense for us to mark the pages that we have translated vs. those contributed by the community.
+
+### Language directive
+
+For intra-site links, use `{{ page.lang }}/` to insert the lang code.  However, these are currently NOT in the English content, and just adding them does not work.  We should be able to sort this out so it becomes a "no op" for translation.
+
+### Header directives
+
+In the Jekyll header only the title text should be translated:
+
+```
+---
+layout: page
+title: Express database integration
+menu: guide
+lang: en
+---
+```
+
+Without special work, we cannot enclose this in comments, but we could add a comment _after_ the block, like this:
+
+```
+---                                                                                          
+layout: page
+title: Express basic routing tutorial
+menu: starter
+lang: en
+---
+<!-- START TRANSLATION HERE -->
+...
+```
+
+But we would need to ensure that the "title" text gets translated.
 
 ## Omit from translation?
 
