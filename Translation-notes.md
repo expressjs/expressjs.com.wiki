@@ -24,7 +24,7 @@ And
 
 This is equivalent to: 
 ```
-<pre><code class="language-javascript">
+<pre><code class="language-javascript" translate="no">
 ...
 </code></pre>
 ```
@@ -32,17 +32,6 @@ This is equivalent to:
 **NOTE**: With the current CSS, you have to put the HTML tags on the same line as the first line of code (and likewise for the closing tags).
 
 It should be possible to simply global search & replace the Kramdown markup to avoid any issues.
-
-**Alternative**: Instead of the above, we could enclose each code block with HTML comments, e.g.:
-
-<pre>
-&lt;!-- DO NOT TRANSLATE -->
-~~~js
-... //JS code
-~~~
-&lt;!-- END DO NOT TRANSLATE -->
-</pre>
-
 
 ### Line endings
 
