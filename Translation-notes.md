@@ -1,4 +1,5 @@
-- [Formatting](#formatting)
+- [Languages](#languages)
+- [Format changes](#format-changes)
 - [Omit from translation](#omit-from-translation)
 - [Existing translations](#existing-translations)
 
@@ -17,11 +18,22 @@ Here are langs planned for initial translation:
 - Russian
 - Korean
 
-## Formatting
+### Mark community vs. official translations
 
-### Kramdown
+It probably makes sense for us to mark the pages that we have translate vs. those contributed by the community.
 
-The only kramdown element we use widely is for a block of JavaScript or shell script:
+## Format changes
+
+These are changes that we will make in the English source files:
+- Code blocks (triple-tildes)
+- Add lang directive to intrasite links
+
+
+NOTE: I am asking the globalization team to make the requisite line ending changes from LF to CRLF.  
+
+### Code blocks
+
+We currently use the following for a block of JavaScript or shell script:
 
 <pre>
 ~~~js
@@ -43,24 +55,11 @@ This is equivalent to:
 </code></pre>
 ```
 
-**NOTE**: With the current CSS, you have to put the HTML tags on the same line as the first line of code (and likewise for the closing tags).
-
-It should be possible to simply global search & replace the Kramdown markup to avoid any issues.
-
-### Line endings
-
-Need to change all EOL from LF to CRLF.  This will likely be a pre/post-processing task, unless
-we find a way to get GH to accept CRLF endings--_looking into this - TBD_.
-
-### Mark community vs. official translations
-
-It probably makes sense for us to mark the pages that we have translate vs. those contributed by the community.
+**NOTE**: With the current CSS, you have to put the HTML tags on the same line as the first line of code (and likewise for the closing tags).  If we use it everywhere, then we should fix the CSS so the tags can be on separate lines.
 
 ### Language directive
 
 For intra-site links, use `{{ page.lang }}/` to insert the lang code.  However, these are currently NOT in the English content, and just adding them does not work.  We should be able to sort this out so it becomes a "no op" for translation.
-
-_Details TBD_
 
 ### Page header
 
