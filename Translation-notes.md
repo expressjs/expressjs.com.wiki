@@ -3,6 +3,20 @@
 - [Existing translations](#existing-translations)
 
 ---
+## Languages
+
+Here are langs planned for initial translation:
+- German
+- French
+- Italian
+- Spanish
+- Brazilian Portuguese
+- Japanese 
+- Simplified Chinese
+- Traditional Chinese
+- Russian
+- Korean
+
 ## Formatting
 
 ### Kramdown
