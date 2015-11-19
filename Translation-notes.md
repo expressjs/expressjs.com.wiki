@@ -27,6 +27,7 @@ It probably makes sense for us to mark the pages that we have translate vs. thos
 These are changes that we will make in the English source files:
 - Code blocks (triple-tildes)
 - Add lang directive to intrasite links
+- Add comments to YAML header
 
 
 NOTE: I am asking the globalization team to make the requisite line ending changes from LF to CRLF.  
