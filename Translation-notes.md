@@ -20,7 +20,7 @@ Here are langs planned for initial translation:
 
 ### Mark community vs. official translations
 
-It probably makes sense for us to mark the pages that we have translate vs. those contributed by the community.
+It probably makes sense for us to mark the pages that we translate vs. those contributed by the community.
 
 ## Format changes
 
