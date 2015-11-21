@@ -62,6 +62,8 @@ This is equivalent to:
 
 For intra-site links, use `{{ page.lang }}/` to insert the lang code.  However, these are currently NOT in the English content, and just adding them does not work.  We should be able to sort this out so it becomes a "no op" for translation.
 
+**EXCEPTION**: Because API docs are not being translated, _do not_ add the lang. directive to links to the api doc.
+
 ### Page header
 
 In the Jekyll header only the title text should be translated:
