@@ -78,14 +78,14 @@ lang: en
 We can enclose this with YAML comments for the translators, like this:
 
 ```
-### TRANSLATE ONLY "title" CONTENT IN THIS SECTION
----                                                                                          
+---
+### TRANSLATE ONLY "title" CONTENT IN THIS SECTION                                                                                       
 layout: page
 title: Express basic routing tutorial
 menu: starter
 lang: en
----
 ### END HEADER BLOCK - BEGIN GENERAL TRANSLATION
+---
 ...
 ```
 
