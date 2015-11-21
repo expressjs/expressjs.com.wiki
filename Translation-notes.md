@@ -42,6 +42,13 @@ We currently use the following for a block of JavaScript or shell script:
 ~~~
 </pre>
 
+This is equivalent to: 
+```
+<pre><code class="language-javascript" translate="no">
+...
+</code></pre>
+```
+
 And
 <pre>
 ~~~sh
@@ -49,9 +56,10 @@ And
 ~~~
 </pre>
 
-This is equivalent to: 
+Is equivalent to:
+
 ```
-<pre><code class="language-javascript" translate="no">
+<pre><code class="language-sh" translate="no">
 ...
 </code></pre>
 ```
