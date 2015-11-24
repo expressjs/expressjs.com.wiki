@@ -10,6 +10,11 @@
 
 **IMPORTANT**: Get content for translation from the `i18n` branch: https://github.com/strongloop/expressjs.com/tree/i18n.
 
+To get this branch:
+```
+git clone -b i18n https://github.com/strongloop/expressjs.com.git
+```
+
 All files to be translated are 
  
 - `_includes/header/header-en.html`
