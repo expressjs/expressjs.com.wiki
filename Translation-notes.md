@@ -10,8 +10,11 @@
 
 **IMPORTANT**: Get content for translation from the `i18n` branch: https://github.com/strongloop/expressjs.com/tree/i18n.
 
-All files to be translated are in the `en` directory.
-Translate all the below _except_ those marked "DO NOT TRANSLATE".
+All files to be translated are 
+ 
+- `_includes/header/header-en.html`
+- `_includes/footer/footer-en.html`
+- `en` directory (see below). Translate all the below _except_ those marked "DO NOT TRANSLATE".
 
 ```
 api.md - DO NOT TRANSLATE (API documentation)
