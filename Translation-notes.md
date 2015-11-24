@@ -19,10 +19,12 @@ All files to be translated are
  
 - `_includes/header/header-en.html`
 - `_includes/footer/footer-en.html`
+- `_includes/notice/notice-en.md`
 - `en` directory (see below). Translate all the below _except_ those marked "DO NOT TRANSLATE".
 
 ```
 api.md - DO NOT TRANSLATE (API documentation)
+
 index.md 
 
 /3x: DO NOT TRANSLATE 
