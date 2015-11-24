@@ -1,9 +1,48 @@
+- [Delivery](#delivery)
 - [Languages](#languages)
 - [Format changes](#format-changes)
 - [Omit from translation](#omit-from-translation)
 - [Existing translations](#existing-translations)
 
 ---
+
+## Delivery 
+
+**IMPORTANT**: Get content for translation from the `i18n` branch: https://github.com/strongloop/expressjs.com/tree/i18n.
+
+All files to be translated are in the `en` directory.
+Translate all the below _except_ those marked "DO NOT TRANSLATE".
+
+```
+api.md - DO NOT TRANSLATE (API documentation)
+index.md 
+
+/3x: DO NOT TRANSLATE 
+
+/4x: DO NOT TRANSLATE (API documentation)
+
+/advanced:
+best-practice-performance.md	pm.md
+best-practice-security.md	security-updates.md
+developing-template-engines.md
+
+/guide:
+behind-proxies.md		migrating-5.md
+database-integration.md		routing.md
+debugging.md			using-middleware.md
+error-handling.md		using-template-engines.md
+migrating-4.md			writing-middleware.md
+
+/resources:
+applications.md	- DO NOT TRANSLATE
+books-blogs.md - DO NOT TRANSLATE
+community.md	glossary.md	middleware.md
+
+/starter:
+basic-routing.md	generator.md		installing.md
+faq.md			hello-world.md		static-files.md	
+```
+
 ## Languages
 
 Here are langs planned for initial translation:
