@@ -25,25 +25,38 @@ index.md
 /4x: DO NOT TRANSLATE (API documentation)
 
 /advanced:
-best-practice-performance.md	pm.md
-best-practice-security.md	security-updates.md
+best-practice-performance.md	
+best-practice-security.md	
 developing-template-engines.md
+pm.md
+security-updates.md
 
 /guide:
-behind-proxies.md		migrating-5.md
-database-integration.md		routing.md
-debugging.md			using-middleware.md
-error-handling.md		using-template-engines.md
-migrating-4.md			writing-middleware.md
+behind-proxies.md		
+database-integration.md		
+debugging.md			
+error-handling.md		
+migrating-4.md			
+migrating-5.md
+routing.md
+using-middleware.md
+using-template-engines.md
+writing-middleware.md
 
 /resources:
 applications.md	- DO NOT TRANSLATE
 books-blogs.md - DO NOT TRANSLATE
-community.md	glossary.md	middleware.md
+community.md	
+glossary.md	
+middleware.md
 
 /starter:
-basic-routing.md	generator.md		installing.md
-faq.md			hello-world.md		static-files.md	
+basic-routing.md	
+generator.md		
+installing.md
+faq.md			
+hello-world.md		
+static-files.md	
 ```
 
 ## Languages
