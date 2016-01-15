@@ -10,7 +10,7 @@ These notes are for preliminary work on [#463](https://github.com/strongloop/exp
 - error
 - error-pages
 - expose-data-to-client
-* hello-world
+* **hello-world** - Simple "Hello World" app
 * jade
 * markdown
 * multi-router
