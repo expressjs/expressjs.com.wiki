@@ -1,5 +1,5 @@
 As part of cleanup:
-- Add copyright and license text to all "distribution" files (anything downloaded by reader/client).
+- Add copyright and license text to all "distribution" files (anything downloaded by reader/client).  Currently, the copyright for all of the existing content is (c) StrongLoop and IBM. The license for any code artifacts should be MIT.
 - Remove translation stuff from YAML preamble.  This can be added back for any future translation iterations (Be careful not to remove the stuff in-between the comments!):
 ```
 ---
