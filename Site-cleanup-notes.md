@@ -1,0 +1,16 @@
+As part of cleanup:
+- Add copyright and license text to all "distribution" files (anything downloaded by reader/client).
+- Remove translation stuff from YAML preamble.  This can be added back for any future translation iterations (Be careful not to remove the stuff in-between the comments!):
+```
+---
+### TRANSLATION INSTRUCTIONS FOR THIS SECTION:
+### TRANSLATE THE VALUE OF THE title ATTRIBUTE AND UPDATE THE VALUE OF THE lang ATTRIBUTE.
+### DO NOT CHANGE ANY OTHER TEXT.
+...
+### END HEADER BLOCK - BEGIN GENERAL TRANSLATION
+---
+```
+- Replace link to http://loopback.io with link to new "Frameworks" page that lists LB as well as other Express-based frameworks.
+- In the footer change, "The Express project is sponsored by StrongLoop" to say something like "Express is a project of the Node.js Foundation", and have it link to http://nodejs.org/foundation
+- In header remove the "Express and Node.js training from StrongLoop" link.
+- On translated pages, add "This translation provided by StrongLoop/IBM" or something similar.  Also add to the home page where it links to the translations.
