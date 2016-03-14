@@ -7,13 +7,13 @@ These notes are for preliminary work on [#463](https://github.com/strongloop/exp
 | content-negotiation | Content negotiation using [rest.format()](http://expressjs.com/en/4x/api.html#res.format). |
 | cookie-sessions| Cookies based sessions |
 | cookies | Store Cookies to the client | Using [cookie-session middleware](https://www.npmjs.com/package/cookie-session). |
-| downloads | |
+| downloads | Send files to the client. |
 | ejs | |
-| error | |
-| error-pages | |
+| error | Error handler example |
+| error-pages | Custom Error pages (500/404/etc) |
 | expose-data-to-client | |
 | hello-world | Simple "Hello World" app |
-| jade | |
+| jade | JADE rendering engine example |
 | markdown | |
 | multi-route | |
 | multipart | |
