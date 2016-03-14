@@ -5,8 +5,8 @@ These notes are for preliminary work on [#463](https://github.com/strongloop/exp
 | auth | Authentication using [express-session](https://www.npmjs.com/package/express-session) middleware.
 | big-view | A large Jade view.|
 | content-negotiation | Content negotiation using [rest.format()](http://expressjs.com/en/4x/api.html#res.format). |
-| cookie-sessions| |
-| cookies | | Using [cookie-session middleware](https://www.npmjs.com/package/cookie-session). |
+| cookie-sessions| Cookies based sessions |
+| cookies | Store Cookies to the client | Using [cookie-session middleware](https://www.npmjs.com/package/cookie-session). |
 | downloads | |
 | ejs | |
 | error | |
