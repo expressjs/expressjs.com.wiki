@@ -14,10 +14,10 @@ These notes are for preliminary work on [#463](https://github.com/strongloop/exp
 | expose-data-to-client | |
 | hello-world | Simple "Hello World" app |
 | jade | JADE rendering engine example |
-| markdown | |
-| multi-route | |
+| markdown | Markdown as a rendering engine |
+| multi-route | Multiple routers example |
 | multipart | |
-| mvc | |
+| mvc | MVC example which auto resolves the corresponding file to render |
 | online | |
 | params | |
 | resource | |
