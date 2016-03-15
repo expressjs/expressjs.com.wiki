@@ -18,17 +18,16 @@ These notes are for preliminary work on [#463](https://github.com/strongloop/exp
 | multi-route | Multiple routers example |
 | multipart | |
 | mvc | MVC example which auto resolves the corresponding file to render |
-| online | |
-| params | |
+| online | Middleware example that saves online users to Redis |
+| params | Manipulate URL params|
 | resource | |
 | route-map | |
-| route-middleware | |
+| route-middleware | Apply middlewares to specific routes |
 | route-separation | |
-| search | |
-| session | |
+| search | Simple search form example |
+| session | Persist session data to Memory/Redis|
 | static-files | |
 | vhost | |
-| view-constructor | |
+| view-constructor | Custom rendering handler |
 | view-locals | |
-| web-service | |
-
+| web-service | Simple Web Service example |
