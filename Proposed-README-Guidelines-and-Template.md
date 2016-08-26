@@ -10,27 +10,18 @@ The purpose of the README is to:
 - Act as a landing page (both on GitHub and npmjs.com) for the module to help people find it via search.  Middleware module READMEs are also incorporated into http://expressjs.com/en/resources/middleware.html.
 - Encourage community contributions and participation.
 
-### Sections
+A README should have each section shown in the template, unless it doesn't make sense for that module.  Section headings are styled as `h2`, that is `##` in markdown.
 
-The README should have the following sections:
+# README Template  
 
-- **Badges**: At the very top, include any applicable badges, such as npm version/downloads, build status, test coverage, etc.
-- **Summary**: A one-sentence description of what the module does.  This should be the same as the npmjs.org blurb (which comes from the description property of `package.json`).  Since npm doesn't handle markdown for the blurb, avoid using markdown in the summary sentence.
-- **Overview**: A paragraph with more high-level information on what the module does, what problems it solves, why one would use it and how, etc.    
-- **Installation**:  Typically this is just
-      `npm install module-name`
-    But include any other steps or requirements.  
-- **Basic use**:  
- - Start with a very simple example in the README, then link to further examples in the `/examples` directory, if provided.  
- - Briefly explain the most common use cases.
-- **Related resources** (optional): Link to other docs, relevant blog posts, other relevant modules.
-- **Tests**: What tests are included; how to run them. The convention for running tests is `npm test`.  All our projects should follow this convention.
-- **Contributors**: Names of module "owners" (lead developers) and other developers who have contributed.
-- **License** - Link to the license, with a short description of what it is, e.g. "MIT" or whatever.
+The README title is the module name, styled as an top-level heading, for example 
+```
+# body-parser
+```
 
-## README Template
+## Badges
 
-### Badges
+At the very top (with no subheading), include any applicable badges, such as npm version/downloads, build status, test coverage, etc. Any badges used should resolve properly (i.e. not display a broken image).
 
 Possible badges include:
 - npm version: `[![NPM Version][npm-image]][npm-url]`
@@ -39,3 +30,53 @@ Possible badges include:
 - Test coverage: `[![Test Coverage][coveralls-image]][coveralls-url]`
 - Tips: `[![Gratipay][gratipay-image]][gratipay-url]`
 
+> For discussion: Do we want to make any badges required?  Or should all be optional?
+
+**Summary**: Following badges, provide a one- or two-sentence description of what the module does.  This should be the same as the npmjs.org blurb (which comes from the description property of `package.json`).  Since npm doesn't handle markdown for the blurb, avoid using markdown in the summary sentence.
+
+**TOC** (Optional): For longer READMEs, provide a table of contents that has a relative link to each section.
+
+## Overview
+
+Optionally, include a `##Overview` section of one or two paragraphs with more high-level information on what the module does, what problems it solves, why one would use it and how.  Don't just repeat what's in the summary.
+
+## Installation
+
+Required.  Titled `##Installation`, this section is typically just:
+      `npm install module-name`
+ 
+But include any other steps or requirements. 
+ 
+## Basic use
+- Provide a general description of how to use the module with code sample.  Include any important caveats or restrictions.
+- Explain the most common use cases.
+
+## Examples
+
+Every README should have at least one example; ideally more.
+
+## API 
+
+> For discussion: Should this come before or after "Examples"?  Most expressjs READMES currently have it first, but it's common to want to see example code first.
+
+Provide complete API documentation.  Every function should have its own sub-heading.
+
+Formatting conventions:
+
+```
+### Function_name(arg, [optional_arg], ... )
+```
+
+## Tests
+
+> For discussion: Do we want to require or suggest this section?
+
+What tests are included; how to run them. The convention for running tests is `npm test`.  All our projects should follow this convention.
+
+## Contributors
+
+Names of module "owners" (lead developers) and other developers who have contributed.
+
+## License
+
+Link to the license, with a short description of what it is, e.g. "MIT" or whatever.  Ideally, avoid putting the license text directly in the README; link to it instead.
