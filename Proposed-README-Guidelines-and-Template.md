@@ -66,11 +66,11 @@ var csurf = require('csurf')
 
 > For discussion: Should this come before or after "Examples"?  Most expressjs READMES currently have it first, but it's common to want to see example code first.
 
-Provide complete API documentation.  Every function should have its own third-level (`###`) sub-heading.
+Provide complete API documentation.  
 
-> For discussion: This formatting spec is pretty detailed so the API doc will match the Express API docs.  Is that appropriate?
+> For discussion: This formatting spec is pretty detailed, so the API doc will match the Express API docs.  Is that appropriate?
 
-Formatting conventions:
+Formatting conventions:  Each function is listed in a 3rd-level heading (`###`), like this:
 
 ```
 ### Function_name(arg, options [, optional_arg]  ... )
