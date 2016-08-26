@@ -37,29 +37,53 @@ Optionally, include a `##Overview` section of one or two paragraphs with more hi
 ## Installation
 
 Required.  Titled `##Installation`, this section is typically just:
-```npm install module-name```
- 
+
+```sh
+$ npm install module-name
+```
+
 But include any other steps or requirements. 
+
+NOTE: Use the `sh` code block to make the shell command display properly on the website. 
  
 ## Basic use
+
 - Provide a general description of how to use the module with code sample.  Include any important caveats or restrictions.
 - Explain the most common use cases.
 
 ## Examples
 
-Every README should have at least one example; ideally more.
+Every README should have at least one example; ideally more.  For code samples, be sure to use the `js` code block, e..g 
+
+```js
+var csurf = require('csurf')
+...
+```
 
 ## API 
 
 > For discussion: Should this come before or after "Examples"?  Most expressjs READMES currently have it first, but it's common to want to see example code first.
 
-Provide complete API documentation.  Every function should have its own sub-heading.
+Provide complete API documentation.  Every function should have its own third-level (`###`) sub-heading.
+
+> For discussion: This is pretty detailed so the API doc will match the Express API docs.  Is that appropriate?
 
 Formatting conventions:
 
 ```
-### Function_name(arg, [optional_arg], ... )
+### Function_name(arg, options [, optional_arg]  ... )
 ```
+
+**Options objects**
+
+For arguments that are objects (for example, options object), describe the properties in a table, as follows.
+This matches the formatting used in the [Express API docs](http://expressjs.com/en/4x/api.html).
+
+|Property | Description | Type | Default|
+|----------|-----------|------------|-------------|
+|Name of the property in `monospace`. | Brief description | String, Number, Boolean, etc. | If applicable.|
+
+If all the properties are required (i.e. there are no defaults), then you can omit the default column.
 
 ## Tests
 
