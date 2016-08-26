@@ -87,7 +87,7 @@ This matches the formatting used in the [Express API docs](http://expressjs.com/
 
 If all the properties are required (i.e. there are no defaults), then you can omit the default column.
 
-Instead of very lengthy descriptions, link out to subsequent paragraphs for more detailed explanation of specific cases (e.g. "When this property is set to 'foobar', xyz happens; see <link to section below>.)
+Instead of very lengthy descriptions, link out to subsequent paragraphs for more detailed explanation of specific cases (e.g. "When this property is set to 'foobar', xyz happens; see &lt;link to following section &gt;.)
 
 If there are options properties that are themselves options, use additional tables.  See http://expressjs.com/en/4x/api.html#app.settings.table `trust proxy` and `etag` properties.
 
