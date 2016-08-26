@@ -15,9 +15,7 @@ The README title is the module name, styled as an top-level heading, for example
 # body-parser
 ```
 
-## Badges
-
-At the very top (with no subheading), include any applicable badges, such as npm version/downloads, build status, test coverage, etc. Any badges used should resolve properly (i.e. not display a broken image).
+**Badges**: At the very top (with no subheading), include any applicable badges, such as npm version/downloads, build status, test coverage, etc. Any badges used should resolve properly (i.e. not display a broken image).
 
 Possible badges include:
 - npm version: `[![NPM Version][npm-image]][npm-url]`
@@ -39,7 +37,7 @@ Optionally, include a `##Overview` section of one or two paragraphs with more hi
 ## Installation
 
 Required.  Titled `##Installation`, this section is typically just:
-      `npm install module-name`
+```npm install module-name```
  
 But include any other steps or requirements. 
  
