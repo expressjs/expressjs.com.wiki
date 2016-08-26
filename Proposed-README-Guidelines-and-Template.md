@@ -32,11 +32,11 @@ Possible badges include:
 
 ## Overview
 
-Optionally, include a `##Overview` section of one or two paragraphs with more high-level information on what the module does, what problems it solves, why one would use it and how.  Don't just repeat what's in the summary.
+Optionally, include a section of one or two paragraphs with more high-level information on what the module does, what problems it solves, why one would use it and how.  Don't just repeat what's in the summary.
 
 ## Installation
 
-Required.  Titled `##Installation`, this section is typically just:
+Required.  This section is typically just:
 
 ```sh
 $ npm install module-name
