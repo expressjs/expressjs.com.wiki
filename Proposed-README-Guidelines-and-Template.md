@@ -91,6 +91,8 @@ Instead of very lengthy descriptions, link out to subsequent paragraphs for more
 
 If there are options properties that are themselves options, use additional tables.  See http://expressjs.com/en/4x/api.html#app.settings.table `trust proxy` and `etag` properties.
 
+> For discussion: Most of the READMEs currently use "sub-sub-sections" for each options property, so if we adopt this, it will require some reformatting (for which I'm happy to open PRs--CRM).
+
 ## Tests
 
 > For discussion: Do we want to require or suggest this section?
