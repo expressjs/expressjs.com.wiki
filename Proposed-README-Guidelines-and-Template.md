@@ -1,10 +1,6 @@
 > **NOTE**: This is currently just a proposal per https://github.com/expressjs/discussions/issues/33 for discussion and is not "official."
 
-## README Guidelines
-
-Every module in expressjs should have a README.md.  
-
-The purpose of the README is to:
+Every module in expressjs should have a README.md.  The purpose of the README is to:
 
 - Explain the purpose of the module and how to use it.
 - Act as a landing page (both on GitHub and npmjs.com) for the module to help people find it via search.  Middleware module READMEs are also incorporated into http://expressjs.com/en/resources/middleware.html.
