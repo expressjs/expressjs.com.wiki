@@ -48,12 +48,14 @@ NOTE: Use the `sh` code block to make the shell command display properly on the 
  
 ## Basic use
 
+> For discussion: I personally prefer "use" over "usage", but that's just my pet peeve ;-)
+
 - Provide a general description of how to use the module with code sample.  Include any important caveats or restrictions.
 - Explain the most common use cases.
 
 ## Examples
 
-Every README should have at least one example; ideally more.  For code samples, be sure to use the `js` code block, e..g 
+Every README should have at least one example; ideally more.  For code samples, be sure to use the `js` code block, for proper display in the website, e.g.: 
 
 ```js
 var csurf = require('csurf')
@@ -66,7 +68,7 @@ var csurf = require('csurf')
 
 Provide complete API documentation.  Every function should have its own third-level (`###`) sub-heading.
 
-> For discussion: This is pretty detailed so the API doc will match the Express API docs.  Is that appropriate?
+> For discussion: This formatting spec is pretty detailed so the API doc will match the Express API docs.  Is that appropriate?
 
 Formatting conventions:
 
@@ -85,6 +87,10 @@ This matches the formatting used in the [Express API docs](http://expressjs.com/
 
 If all the properties are required (i.e. there are no defaults), then you can omit the default column.
 
+Instead of very lengthy descriptions, link out to subsequent paragraphs for more detailed explanation of specific cases (e.g. "When this property is set to 'foobar', xyz happens; see <link to section below>.)
+
+If there are options properties that are themselves options, use additional tables.  See http://expressjs.com/en/4x/api.html#app.settings.table `trust proxy` and `etag` properties.
+
 ## Tests
 
 > For discussion: Do we want to require or suggest this section?
@@ -94,6 +100,8 @@ What tests are included; how to run them. The convention for running tests is `n
 ## Contributors
 
 Names of module "owners" (lead developers) and other developers who have contributed.
+
+> Most current READMEs don't have this.  Is it appropriate?
 
 ## License
 
