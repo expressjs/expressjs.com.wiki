@@ -95,9 +95,11 @@ If there are options properties that are themselves options, use additional tabl
 
 ## Tests
 
-> For discussion: Do we want to require or suggest this section?
+What tests are included.
 
-What tests are included; how to run them. The convention for running tests is `npm test`.  All our projects should follow this convention.
+How to run them. 
+
+The convention for running tests is `npm test`.  All our projects should follow this convention.
 
 ## Contributors
 
