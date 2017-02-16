@@ -1,4 +1,4 @@
-> Use this template to create a README file for a new module.  To use it, view the source then copy/paste into your README.md file.  Follow the detailed [README guidelines](Proposed-README-Guidelines-and-Template) to fill in the sections.
+> Use this template to create a README file for a new module.  To use it, copy/paste the markdown below into your README.md file.  Follow the detailed [README guidelines](Proposed-README-Guidelines-and-Template) to fill in the sections.
 
 ---
 
