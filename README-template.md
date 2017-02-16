@@ -15,7 +15,9 @@ One- or two-sentence description of what the module does.
 
 ## Overview
 
-Optionally, include a section of one or two paragraphs with more high-level information on what the module does, what problems it solves, why one would use it and how.  Don't just repeat what's in the summary.
+Optionally, include a section of one or two paragraphs with more high-level 
+information on what the module does, what problems it solves, why one would 
+use it and how.  Don't just repeat what's in the summary.
 
 ## Installation
 
@@ -42,9 +44,11 @@ What tests are included and how to run them.
 
 ## Contributors
 
-Names of module "owners" (lead developers) and other developers who have contributed.
+Names of module "owners" (lead developers) and other developers who 
+have contributed.
 
 ## License
 
-Link to the license, with a short description of what it is, e.g. "MIT" or whatever.  
+Link to the license, with a short description of what it is, 
+e.g. "MIT" or whatever.  
 </pre>
