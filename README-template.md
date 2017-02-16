@@ -1,10 +1,17 @@
 > Use this template to create a README file for a new module.  To use it, view the source then copy/paste into your README.md file.  Follow the detailed [README guidelines](Proposed-README-Guidelines-and-Template) to fill in the sections.
 
+---
+
+<pre>
 # module-name  
 
-**Badges** (optional)
+**Badges** 
 
-**Summary** a one- or two-sentence description of what the module does.  
+Optional badges such as npm version, test and build coverage, and so on.
+
+**Summary** 
+
+One- or two-sentence description of what the module does.  
 
 ## Overview
 
@@ -40,3 +47,4 @@ Names of module "owners" (lead developers) and other developers who have contrib
 ## License
 
 Link to the license, with a short description of what it is, e.g. "MIT" or whatever.  
+</pre>
