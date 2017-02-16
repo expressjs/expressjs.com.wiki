@@ -33,7 +33,6 @@ General description of how to use the module with basic example.
 
 Full API documentation.  
 
-
 ## Examples
 
 Additional examples here.
