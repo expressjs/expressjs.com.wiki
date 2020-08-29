@@ -15,3 +15,6 @@ As part of cleanup:
 - In header remove the "Express and Node.js training from StrongLoop" link.
 - On translated pages, add "This translation provided by StrongLoop/IBM" or something similar.  Also add to the home page where it links to the translations.
 - Import changes from https://github.com/expressjs/express-api-docs/pull/3.  
+
+Home page banner commit:
+https://github.com/expressjs/expressjs.com/commit/daeac13b38ced6b354aa94f4ba6fb3c396981895
