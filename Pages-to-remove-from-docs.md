@@ -9,4 +9,8 @@ Let's remove these ancillary pages:
 `*` These are marked with this warning:
 > Warning: This information refers to third-party sites, products, or modules that are not maintained by the Expressjs team. Listing here does not constitute an endorsement or recommendation from the Expressjs project team.
 
-Per https://github.com/expressjs/discussions/issues/105
+Per 
+- https://github.com/expressjs/discussions/issues/211
+- https://github.com/expressjs/discussions/issues/105
+
+This will also enable us to close a number of open issues and PRs.
