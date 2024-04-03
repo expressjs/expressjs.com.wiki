@@ -1,0 +1,12 @@
+Let's remove these ancillary pages:
+- [Template engines](https://expressjs.com/en/resources/template-engines.html) *
+- [Companies using Express](https://expressjs.com/en/resources/companies-using-express.html)
+- [Open source projects using Express](https://expressjs.com/en/resources/open-source-using-express.html) *
+- [Additional learning])https://expressjs.com/en/resources/learning.html) *
+- [Process managers](https://expressjs.com/en/advanced/pm.html) *
+- [Frameworks built on Express](https://expressjs.com/en/resources/frameworks.html) *
+
+`*` These are marked with this warning:
+> Warning: This information refers to third-party sites, products, or modules that are not maintained by the Expressjs team. Listing here does not constitute an endorsement or recommendation from the Expressjs project team.
+
+Per https://github.com/expressjs/discussions/issues/105
