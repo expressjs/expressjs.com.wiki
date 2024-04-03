@@ -2,7 +2,7 @@ Let's remove these ancillary pages:
 - [Template engines](https://expressjs.com/en/resources/template-engines.html) *
 - [Companies using Express](https://expressjs.com/en/resources/companies-using-express.html)
 - [Open source projects using Express](https://expressjs.com/en/resources/open-source-using-express.html) *
-- [Additional learning])https://expressjs.com/en/resources/learning.html) *
+- [Additional learning](https://expressjs.com/en/resources/learning.html) *
 - [Process managers](https://expressjs.com/en/advanced/pm.html) *
 - [Frameworks built on Express](https://expressjs.com/en/resources/frameworks.html) *
 
