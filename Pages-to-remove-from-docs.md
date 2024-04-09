@@ -16,3 +16,19 @@ Per
 - https://github.com/expressjs/discussions/issues/105
 
 This will also enable us to close a number of open issues and PRs.
+
+## How to do it
+
+Remove these files:
+
+`en` dir:
+- `resources/template-engines.md`
+- `resources/companies-using-express.md`
+- `resources/open-source-using-express.md`
+- `resources/learning.md`
+- `resources/frameworks.md`
+- `advanced/pm.md`
+
+All other lang dirs:
+- `advanced/pm.md`
+- `resources/learning.md`
