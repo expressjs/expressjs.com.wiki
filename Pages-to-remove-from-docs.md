@@ -1,4 +1,11 @@
-Let's remove these ancillary pages in the "Resources" menu:
+Per these issues
+- https://github.com/expressjs/discussions/issues/211
+- https://github.com/expressjs/discussions/issues/105
+
+Let's remove these ancillary pages.  This will also enable us to close a number of open issues and PRs.
+
+In the "Resources" menu:
+
 - [Template engines](https://expressjs.com/en/resources/template-engines.html) * (NOTE: This is in addition to the "Guide > Using template engines" and "Advanced topics > Developing template engines" topics) 
 - [Companies using Express](https://expressjs.com/en/resources/companies-using-express.html)
 - [Open source projects using Express](https://expressjs.com/en/resources/open-source-using-express.html) *
@@ -11,12 +18,6 @@ And these under the "Advanced" menu:
 
 `*` These are marked with this warning:
 > Warning: This information refers to third-party sites, products, or modules that are not maintained by the Expressjs team. Listing here does not constitute an endorsement or recommendation from the Expressjs project team.
-
-Per 
-- https://github.com/expressjs/discussions/issues/211
-- https://github.com/expressjs/discussions/issues/105
-
-This will also enable us to close a number of open issues and PRs.
 
 ## How to do it
 
