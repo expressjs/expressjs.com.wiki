@@ -2,11 +2,11 @@ Let's remove these ancillary pages in the "Resources" menu:
 - [Template engines](https://expressjs.com/en/resources/template-engines.html) * (NOTE: This is in addition to the "Guide > Using template engines" and "Advanced topics > Developing template engines" topics) 
 - [Companies using Express](https://expressjs.com/en/resources/companies-using-express.html)
 - [Open source projects using Express](https://expressjs.com/en/resources/open-source-using-express.html) *
-- [Additional learning](https://expressjs.com/en/resources/learning.html) *
+- [Additional learning](https://expressjs.com/en/resources/learning.html) * NOTE: THIS IS LOCALIZED
 - [Frameworks built on Express](https://expressjs.com/en/resources/frameworks.html) *
 
 And this one under the "Advanced" menu:
-- [Process managers](https://expressjs.com/en/advanced/pm.html) *
+- [Process managers](https://expressjs.com/en/advanced/pm.html) * NOTE: THIS IS LOCALIZED
 
 `*` These are marked with this warning:
 > Warning: This information refers to third-party sites, products, or modules that are not maintained by the Expressjs team. Listing here does not constitute an endorsement or recommendation from the Expressjs project team.
