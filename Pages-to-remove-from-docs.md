@@ -5,8 +5,9 @@ Let's remove these ancillary pages in the "Resources" menu:
 - [Additional learning](https://expressjs.com/en/resources/learning.html) * NOTE: THIS IS LOCALIZED
 - [Frameworks built on Express](https://expressjs.com/en/resources/frameworks.html) *
 
-And this one under the "Advanced" menu:
+And these under the "Advanced" menu:
 - [Process managers](https://expressjs.com/en/advanced/pm.html) * NOTE: THIS IS LOCALIZED
+- [Health Checks and Graceful Shutdown > Third-party solutions](https://expressjs.com/en/advanced/healthcheck-graceful-shutdown.html#third-party-solutions)
 
 `*` These are marked with this warning:
 > Warning: This information refers to third-party sites, products, or modules that are not maintained by the Expressjs team. Listing here does not constitute an endorsement or recommendation from the Expressjs project team.
@@ -38,3 +39,7 @@ All other lang dirs:
 2 * 15 langs = 30 files total
 
 Grand total of 36 files removed.  
+
+## Keeping the content?
+
+We could move the content to this wiki.  Pros/cons?
