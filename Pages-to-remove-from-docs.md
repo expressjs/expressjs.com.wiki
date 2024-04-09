@@ -29,6 +29,12 @@ Remove these files:
 - `resources/frameworks.md`
 - `advanced/pm.md`
 
+6 files total 
+
 All other lang dirs:
 - `advanced/pm.md`
 - `resources/learning.md`
+
+2 * 15 langs = 30 files total
+
+Grand total of 36 files removed.  
