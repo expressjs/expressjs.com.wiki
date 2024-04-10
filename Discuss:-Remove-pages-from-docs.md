@@ -30,8 +30,9 @@ Remove these files:
 - `resources/learning.md`
 - `resources/frameworks.md`
 - `advanced/pm.md`
+- `advanced/healthcheck-graceful-shutdown.md` section `## Third-party solutions`
 
-6 files total 
+6 files total, plus part of one file
 
 All other lang dirs:
 - `advanced/pm.md`
