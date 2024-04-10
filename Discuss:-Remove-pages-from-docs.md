@@ -1,4 +1,4 @@
-As discussed in the TC, we will move forward with this suggestion, leaving the door open for potentially adding a page in the future for "Sponsors" (when we have them) and for OS frameworks that we closely collaborate with.  These additions will be addressed in the future if/when appropriate.
+As discussed in the TC, we will move forward with this suggestion, leaving the door open for potentially adding a page in the future for "Sponsors" (when we have them) and for OS frameworks that we closely collaborate with.  These additions will be addressed in the future if/when appropriate.  We won't keep the content (other than in Git history).
 
 Per these issues
 - https://github.com/expressjs/discussions/issues/211
@@ -43,7 +43,3 @@ All other lang dirs:
 2 * 15 langs = 30 files total
 
 Grand total of 36 files removed.  
-
-## Keeping the content?
-
-We could move the content to this wiki.  Pros/cons?
