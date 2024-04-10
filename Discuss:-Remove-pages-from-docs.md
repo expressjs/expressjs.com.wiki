@@ -1,3 +1,5 @@
+As discussed in the TC, we will move forward with this suggestion, leaving the door open for potentially adding a page in the future for "Sponsors" (when we have them) and for OS frameworks that we closely collaborate with.  These additions will be addressed in the future if/when appropriate.
+
 Per these issues
 - https://github.com/expressjs/discussions/issues/211
 - https://github.com/expressjs/discussions/issues/105
