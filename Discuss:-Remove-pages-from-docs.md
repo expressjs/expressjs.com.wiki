@@ -2,7 +2,7 @@ Per these issues
 - https://github.com/expressjs/discussions/issues/211
 - https://github.com/expressjs/discussions/issues/105
 
-Let's remove these ancillary pages.  This will also enable us to close a number of open issues and PRs.
+Let's remove these ancillary pages.  This will also enable us to close a number of other open issues and PRs.
 
 In the "Resources" menu:
 
