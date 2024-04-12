@@ -6,7 +6,7 @@ NOTE: The current expressjs.com site may not adhere to these guidelines, but:
 
 See also: [Node.js doc style guide](https://github.com/nodejs/docs/blob/master/STYLE-GUIDE.md).
 
-##Headings 
+## Headings 
 
 Use [sentence case](http://grammar.about.com/od/rs/g/Sentence-Case.htm) for headings.  Basically, capitalize the first word; other words are only capitalized if they would normally be capitalized in a sentence.
 
